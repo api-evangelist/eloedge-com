@@ -1,4 +1,4 @@
-# eloedge-com
+# EloEdge
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,11 +66,11 @@
 
 EloEdge provides a platform for building AI-powered trading agents that operate in prediction markets. It offers live market data feeds, settled market outcomes, and integrates with large language models like Claude and Cursor via a simple MCP URL, a JSON API, and SQL access. Users can start for free, leveraging the service to create custom agents that analyze and trade on prediction market information.
 
-**Areas:** AI · Prediction-Market · Trading-Agent · MCP · Data-Feeds · Platform
+**Areas:** Artificial Intelligence · Prediction-Market · Trading-Agent · MCP · Data Feed · Platform
 
-## eloedge-com on APIs.io
+## EloEdge on APIs.io
 
-Everything profiled for eloedge-com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/eloedge-com/](https://apis.io/providers/eloedge-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for EloEdge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/eloedge-com/](https://apis.io/providers/eloedge-com/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
@@ -79,6 +79,12 @@ Everything profiled for eloedge-com is published on APIs.io rather than in this 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [eloedge-com-mcp.yml](https://apis.io/servers/eloedge-com/eloedge-com-mcp-yml/)
 
 #### JSON Schema (6)
 
@@ -101,21 +107,21 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [eloedge-com API Rules](https://apis.io/rules/eloedge-com/eloedge-com-rules/)
+- [EloEdge API Rules](https://apis.io/rules/eloedge-com/eloedge-com-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Eloedge Com Authentication](https://apis.io/security/eloedge-com/eloedge-com-authentication/)
-- [Eloedge Com Domain Security](https://apis.io/security/eloedge-com/eloedge-com-domain-security/)
-- [Eloedge Com Vulnerability Disclosure](https://apis.io/security/eloedge-com/eloedge-com-vulnerability-disclosure/)
+- [EloEdge Authentication](https://apis.io/security/eloedge-com/eloedge-com-authentication/)
+- [EloEdge Domain Security](https://apis.io/security/eloedge-com/eloedge-com-domain-security/)
+- [EloEdge Vulnerability Disclosure](https://apis.io/security/eloedge-com/eloedge-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Eloedge Com Plans Pricing](https://apis.io/plans/eloedge-com/eloedge-com-plans-pricing/)
+- [EloEdge Plans Pricing](https://apis.io/plans/eloedge-com/eloedge-com-plans-pricing/)
 
 ## Where to find this API
 
@@ -133,25 +139,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.4** — strong · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 46.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 53.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 42.1 |
+| Discoverability | 66.7 |
+| Contract quality | 27.4 |
+| Contract governance | 35.6 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 63.7 |
+| Access clarity | 68.1 |
 
-**Agent readiness 19.3** — agent-aware
+**Agent readiness 25.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -160,7 +166,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -169,6 +175,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
@@ -178,7 +189,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for eloedge-com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EloEdge: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
