@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EloEdge provides a platform for building AI-powered trading agents that operate in prediction markets. It offers live market data feeds, settled market outcomes, and integrates with large language models like Claude and Cursor via a simple MCP URL, a JSON API, and SQL access. Users can start for free, leveraging the service to create custom agents that analyze and trade on prediction market information.
+EloEdge provides a platform for building AI‑powered trading agents that operate in prediction markets. It offers live market data feeds, settled market outcomes, and integrates with large language models such as Claude and Cursor via a simple MCP URL, a JSON API, and SQL access. Users can start for free, leveraging the service to create custom agents that analyze and trade on prediction market information. The site highlights live feeds and every settled market, piped into AI agents, with a focus on ease of use and free tier access for developers building autonomous trading bots.
 
 **Areas:** Artificial Intelligence · Prediction-Market · Trading-Agent · MCP · Data Feed · Platform
 
